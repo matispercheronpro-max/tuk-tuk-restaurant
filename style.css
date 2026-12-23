@@ -102,6 +102,13 @@ img{display:block;max-width:100%}
   scroll-snap-align:start;background:var(--accent-soft);
   box-shadow:0 26px 50px -40px rgba(50,33,20,.5);
 }
+/* Galerie : petit tag sur chaque photo (à la carte / le dimanche / plat éphémère) */
+.galerie-fig{position:relative;margin:0;overflow:hidden;}
+.galerie-fig img{display:block;width:100%;height:100%;object-fit:cover;}
+.galerie-tag{position:absolute;left:12px;top:12px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1;padding:7px 11px;border-radius:30px;}
+.tag-carte{background:var(--surface);color:var(--accent);}
+.tag-dimanche{background:var(--accent);color:var(--accent-ink);}
+.tag-ephemere{background:rgba(43,36,32,.78);color:var(--accent-ink);}
 .galerie-placeholder{
   display:flex;align-items:center;justify-content:center;
   border:1px dashed var(--line);
